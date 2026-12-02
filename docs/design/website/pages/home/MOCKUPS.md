@@ -7,11 +7,11 @@
 - Procedencia: imagen conceptual generada con ChatGPT durante la exploración visual del proyecto, variante verde industrial con iluminación naranja; corresponde a la última imagen que el mantenedor eligió guardar.
 - Identificador de generación: `b07255d9-bbd8-42ac-8cd6-483b854d30e4`.
 - Nombre original: `a_highly_detailed_full_page_dark_cyber_industrial.png`.
-- Ruta de destino prevista (aún no incorporada): `docs/design/website/pages/home/mockups/home-v001-industrial-green.png`.
+- Ruta incorporada: [home-v001-industrial-green.png](mockups/home-v001-industrial-green.png).
 - Formato: PNG RGB, 1199 × 1312 px, 2091878 bytes.
 - SHA-256 del original: `054f1c2a96fbc8d6b0115a637fbef98bc87dfedc19aff60f8277c21fcfb36e5e`.
 - SHA de blob Git del original: `0fc7b01c8322b8b2d8344c3d7535c68b8c4f2503`.
-- Estado de incorporación: pendiente de transferir el PNG original a GitHub; el acceso actual permite publicar texto, pero no transferir directamente el binario desde el entorno de trabajo. El mantenedor informó haber guardado la imagen. No enlazar una ruta inexistente como si ya estuviera disponible.
+- Estado de incorporación: verificado. El mantenedor publicó el original; el árbol remoto de `f845e9dfbc049838b3ddece8b2e7f898f694084e` contiene el archivo con el mismo tamaño y SHA de blob Git que el original. El SHA-256 del original fue recalculado y coincide con el registrado; no se recalculó el SHA-256 sobre una descarga remota independiente.
 - Uso: referencia conceptual interna del diseño del proyecto; no asumir que los logotipos de terceros representados en la maqueta conceden derechos de marca o reutilización de assets. Revisar recursos definitivos antes de publicación del sitio.
 
 ## Composición observada
@@ -24,8 +24,8 @@ La gráfica comparativa y la versión de shell visibles son ilustrativas. No hay
 
 Se exploraron una versión inicial en inglés, una versión en español y variantes ámbar, cian, magenta y roja, además de verde Matrix saturado. El mantenedor prefirió el verde industrial a la variante saturada; el cian quedó como exploración, no como color principal aprobado. No se incluyen imágenes de variantes descartadas en esta intervención.
 
-## Criterio para completar la incorporación
+## Validación de incorporación
 
-Copiar el PNG original sin reexportar ni editar a la ruta prevista, comprobar su SHA-256 y blob Git, incorporarlo en un commit y verificar el HEAD y el blob remoto. Después actualizar este registro y el estado de F00.7; no declarar completada la etapa antes de esa comprobación.
+PASS documental y de integridad Git: SHA-256 del original recalculado, tamaño y SHA de blob coincidentes con el árbol remoto, ruta existente y HEAD remoto comprobado. La incorporación no valida una implementación web ni los datos ilustrativos del diseño.
 
 Véanse [dirección artística](../../../ART_DIRECTION.md) y [convenciones de diseño](../../../README.md).

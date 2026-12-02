@@ -17,6 +17,6 @@ Fundación visual F00.7. Fecha de registro: 2026-12-02.
 - No publicar capturas ni código de terceros sin comprobar derechos de redistribución. La licencia MIT del proyecto no se extiende automáticamente a recursos externos.
 - Una maqueta aprobada orienta fidelidad visual; la especificación de página, los tokens, las interacciones, el responsive y la accesibilidad se definirán en W01/W02. No confundir aprobación visual con implementación.
 
-La imagen seleccionada está identificada y verificada en el entorno de trabajo, pero su incorporación binaria al repositorio sigue pendiente; véase el registro de maquetas. No se considera cerrada F00.7 hasta comprobar ese archivo en Git.
+La [maqueta HOME-V001](website/pages/home/mockups/home-v001-industrial-green.png) está incorporada y su integridad verificada mediante coincidencia del blob Git con el original. F00.7 queda cerrada en alcance documental y de preservación visual; véase el [registro de maquetas](website/pages/home/MOCKUPS.md).
 
 Véase el [roadmap web](../roadmap/WEBSITE.md).

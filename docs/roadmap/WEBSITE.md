@@ -4,7 +4,7 @@ Actividad recreativa paralela al aprendizaje. No requiere que el núcleo de la s
 
 ## Dirección aprobada
 
-Sitio en español, estética Cyberpunk Industrial con influencia Matrix, predominio verde neón sobre superficies oscuras. Conservar la maqueta seleccionada como referencia principal, sin tratarla como especificación de tokens, textos finales, animaciones o rendimiento. La [fundación de diseño](../design/README.md) contiene la dirección artística y el registro visual; W00 sigue en curso hasta incorporar el PNG original.
+Sitio en español, estética Cyberpunk Industrial con influencia Matrix, predominio verde neón sobre superficies oscuras. Conservar la maqueta seleccionada como referencia principal, sin tratarla como especificación de tokens, textos finales, animaciones o rendimiento. La [fundación de diseño](../design/README.md) contiene la dirección artística y el registro visual; W00 está cerrada en alcance de fundación visual: el PNG original fue incorporado y su integridad Git verificada.
 
 ## Plan propuesto
 
