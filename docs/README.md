@@ -12,6 +12,7 @@ Este índice organiza las fuentes de verdad del proyecto. La documentación se e
 | [Glosario](project/GLOSSARY.md) | Terminología común. |
 | [Estado](project/STATUS.md) | Continuidad, fundación y pendientes reales. |
 | [Registro de decisiones (ADR)](decisions/README.md) | Justificación, consecuencias y trazabilidad de decisiones arquitectónicas. |
+| [Diseño](design/README.md) | Dirección artística, identidad, referencias y registro de maquetas. |
 | [Roadmap de aprendizaje](roadmap/LEARNING.md) | Conocimientos, experimentos y evidencias educativas. |
 | [Roadmap de shell](roadmap/SHELL.md) | Evolución funcional y técnica del producto. |
 | [Roadmap web](roadmap/WEBSITE.md) | Evolución del diseño y sitio público. |

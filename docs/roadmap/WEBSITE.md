@@ -4,7 +4,7 @@ Actividad recreativa paralela al aprendizaje. No requiere que el núcleo de la s
 
 ## Dirección aprobada
 
-Sitio en español, estética Cyberpunk Industrial con influencia Matrix, predominio verde neón sobre superficies oscuras. Conservar la maqueta seleccionada como referencia principal, sin tratarla como especificación de tokens, textos finales, animaciones o rendimiento. El registro visual detallado corresponde a F00.7.
+Sitio en español, estética Cyberpunk Industrial con influencia Matrix, predominio verde neón sobre superficies oscuras. Conservar la maqueta seleccionada como referencia principal, sin tratarla como especificación de tokens, textos finales, animaciones o rendimiento. La [fundación de diseño](../design/README.md) contiene la dirección artística y el registro visual; W00 sigue en curso hasta incorporar el PNG original.
 
 ## Plan propuesto
 
@@ -24,11 +24,6 @@ La numeración W es una propuesta de organización, no etapas ya aprobadas como 
 
 ## Referencias aportadas
 
-- [Cyberdeck](https://www.uilora.com/get-started/web/components/navigations-structure/mega-menus/cyberdeck): navegación.
-- [Cyberpunk Form](https://www.uilora.com/get-started/web/components/ui-components/forms/cyberpunk-form): formularios.
-- [Cyber Toast](https://www.uilora.com/get-started/web/components/ui-components/toasts/cyber): notificaciones.
-- [Cyber Terminal FAQ](https://www.uilora.com/get-started/web/components/content-blocks/faq/faq-cyber): acordeones.
-
-No se afirma que el código, animaciones o licencias de estos componentes hayan sido verificados. Son referencias, no dependencias. En F00.7 se establecerá su registro canónico de diseño y este listado podrá sustituirse por un enlace.
+Consultar el [registro canónico de referencias visuales](../design/REFERENCES.md). No son dependencias ni autorizaciones de reutilización.
 
 Preservar independencia de builds y evitar introducir dependencias web en la shell. Las páginas de arquitectura y rendimiento deben consumir datos reales o declarar explícitamente su carácter ilustrativo. La web debe reflejar la filosofía de ligereza del producto sin prometer métricas aún no medidas.

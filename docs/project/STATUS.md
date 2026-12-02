@@ -9,6 +9,7 @@
 - Commit inicial: `c81edfcf5c5746f7f8ffced4f90890e821319ce4`.
 - Gobernanza publicada y verificada en `e0fb09b78997395f01f7f9da87aba03b11008a09` (base de la intervención F00.5).
 - Fundación documental F00.5 publicada y verificada en `674c76fab247a92e22478ce3411f8097a6ef133b` (base de la intervención F00.6).
+- Registro inicial de ADR F00.6 publicado y verificado en `5c87b1ab0446e61dfa056332d0c800a0e22f20cd` (base de F00.7).
 - No hay evidencia de paquete Cargo, código fuente de shell, framework web, CI, tests o benchmarks ejecutados. No existen funcionalidades publicables como implementadas.
 
 ## Fundación
@@ -21,14 +22,14 @@
 | F00.4 | Validada | Cinco AGENTS.md publicados; HEAD e integridad de blobs verificados. |
 | F00.5 | Cerrada | Índice, cinco documentos de proyecto y tres roadmaps incorporados en el commit de fundación documental. |
 | F00.6 | Cerrada | Nueve ADR aceptados, índice y plantilla incorporados; validación documental, no funcional. |
-| F00.7 | Pendiente | Fundación de diseño, maqueta seleccionada, referencias y procedencia. |
+| F00.7 | En curso | Dirección artística, identidad y referencias registradas; incorporación y verificación del PNG original pendientes. |
 | F00.8 | Pendiente | Estándares de ingeniería y validación inicial aplicable. |
 | F00.9 | Pendiente | Revisión integral y cierre de la fundación. |
 
 ## Continuidad
 
-El mantenedor está estudiando Rust y ha solicitado conservar el carácter educativo de la shell. El sitio web puede avanzar independientemente como actividad recreativa. La dirección Cyberpunk Industrial y la variante verde de la home han sido seleccionadas como referencia visual; tokens, assets, textos definitivos y comportamiento aún no se especificaron. No se ha incorporado esa imagen al repositorio.
+El mantenedor está estudiando Rust y ha solicitado conservar el carácter educativo de la shell. El sitio web puede avanzar independientemente como actividad recreativa. La dirección Cyberpunk Industrial y la variante verde de la home han sido seleccionadas como referencia visual; tokens, assets, textos definitivos y comportamiento aún no se especificaron. La [fundación de diseño](../design/README.md) y el [registro de la maqueta](../design/website/pages/home/MOCKUPS.md) documentan la selección y huella del PNG original; la imagen todavía no se ha incorporado al repositorio.
 
-El [registro inicial de ADR](../decisions/README.md) conserva las nueve decisiones ratificadas durante F00.6. La siguiente etapa es F00.7: fundación de diseño. Completar F00.8 y F00.9 en su propio alcance. No inicializar Cargo ni un framework web antes de la etapa y autorización correspondientes. El aprendizaje técnico sigue el [roadmap educativo](../roadmap/LEARNING.md); el producto y sitio tienen sus planes independientes.
+El [registro inicial de ADR](../decisions/README.md) conserva las nueve decisiones ratificadas durante F00.6. Completar F00.7 incorporando y verificando el PNG original antes de declarar su cierre. F00.8 y F00.9 conservan su propio alcance. No inicializar Cargo ni un framework web antes de la etapa y autorización correspondientes. El aprendizaje técnico sigue el [roadmap educativo](../roadmap/LEARNING.md); el producto y sitio tienen sus planes independientes.
 
 Los agentes deben verificar el HEAD actual y las instrucciones vigentes al retomar una tarea. Los hashes anteriores son evidencia histórica, no una afirmación de HEAD futuro.

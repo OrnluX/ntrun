@@ -16,12 +16,7 @@ La dirección aprobada es Cyberpunk Industrial con verde neón y estética de in
 - Mantener componentes, tokens y estados de interacción coherentes. Incorporar un design system a medida que existan patrones confirmados; no crear un catálogo completo de componentes vacíos.
 - Evaluar responsive, teclado, foco visible, lectores de pantalla, contraste, zoom y reducción de movimiento desde el diseño. No depender exclusivamente del color ni de hover para transmitir información. Los efectos glitch, CRT y Matrix rain deben ser prescindibles y no impedir lectura o interacción.
 
-Referencias visuales aportadas (no dependencias ni permisos de redistribución):
-
-- [REF-001 — Cyberdeck](https://www.uilora.com/get-started/web/components/navigations-structure/mega-menus/cyberdeck).
-- [REF-002 — Cyberpunk Form](https://www.uilora.com/get-started/web/components/ui-components/forms/cyberpunk-form).
-- [REF-003 — Cyber Toast](https://www.uilora.com/get-started/web/components/ui-components/toasts/cyber).
-- [REF-004 — Cyber Terminal FAQ](https://www.uilora.com/get-started/web/components/content-blocks/faq/faq-cyber).
+Consultar el [registro canónico de referencias visuales](../docs/design/REFERENCES.md) y la [dirección artística](../docs/design/ART_DIRECTION.md). Las referencias no son dependencias ni permisos de redistribución.
 
 Verificar licencias, atribuciones y funcionamiento real antes de reutilizar código o assets; distinguir lo observado en una captura de lo verificado en una implementación.
 
