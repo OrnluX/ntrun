@@ -11,6 +11,7 @@ Este índice organiza las fuentes de verdad del proyecto. La documentación se e
 | [Principios](project/PRINCIPLES.md) | Criterios transversales de ingeniería y aprendizaje. |
 | [Glosario](project/GLOSSARY.md) | Terminología común. |
 | [Estado](project/STATUS.md) | Continuidad, fundación y pendientes reales. |
+| [Registro de decisiones (ADR)](decisions/README.md) | Justificación, consecuencias y trazabilidad de decisiones arquitectónicas. |
 | [Roadmap de aprendizaje](roadmap/LEARNING.md) | Conocimientos, experimentos y evidencias educativas. |
 | [Roadmap de shell](roadmap/SHELL.md) | Evolución funcional y técnica del producto. |
 | [Roadmap web](roadmap/WEBSITE.md) | Evolución del diseño y sitio público. |
@@ -41,7 +42,7 @@ Las áreas todavía no materializadas son previstas, no documentos existentes. N
 - **Validado:** comprobación realizada, con método, alcance y resultado registrados.
 - **Pendiente / bloqueado:** trabajo no realizado o impedido por una causa explícita.
 
-Un roadmap no es un contrato; una maqueta no es una interfaz implementada; una meta numérica no es una medición. Los ADR justificarán decisiones significativas sin duplicar contratos. Las discrepancias entre documentos y código se investigan y resuelven con autorización, no cambiando silenciosamente la fuente.
+Un roadmap no es un contrato; una maqueta no es una interfaz implementada; una meta numérica no es una medición. Los [ADR](decisions/README.md) justifican decisiones significativas sin duplicar contratos. Las discrepancias entre documentos y código se investigan y resuelven con autorización, no cambiando silenciosamente la fuente.
 
 ## Mantenimiento
 
