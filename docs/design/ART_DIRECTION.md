@@ -29,6 +29,10 @@ Combinación aprobada para explorar la fidelidad al concepto original (2026-12-0
 
 La navegación de escritorio adopta un marco inclinado independiente, chasis exterior angular con escalón inferior y botón de descarga biselado; el logo del header utiliza un [wordmark SVG propio](../../website/prototypes/home/assets/ntrun-wordmark.svg), trazado a partir de la referencia conceptual en inglés aportada por el mantenedor: símbolo verde, letras condensadas de geometría angular con degradado verde a blanco verdoso y cursor verde. No depende de fuentes ni representa todavía una marca definitiva; queda pendiente de aprobación visual. El enlace conserva su nombre accesible y el footer no se modifica. El acceso al repositorio muestra solo el icono GitHub de [Font Awesome Free 6.7.2](https://github.com/FortAwesome/Font-Awesome/blob/6.7.2/svgs/brands/github.svg), CC BY 4.0, copyright 2024 Fonticons, Inc.; se conserva atribución en el SVG. La navegación mantiene los textos en español y las interacciones existentes, con segunda fila en anchos intermedios y menú compacto en mobile. Es una aproximación de diseño pendiente de aceptación visual, no una especificación definitiva de marca.
 
+## Terminal del hero
+
+Marco angular continuo con iluminación perimetral estática construida en CSS, sin recursos rasterizados adicionales; salida inicial visible, barra de desplazamiento fina, directorios en cian, usuario y ruta diferenciados, y cursor de bloque al estar vacío el campo de comando. El cursor parpadea solo al enfocar la entrada y respeta la reducción de movimiento. La terminal conserva los comandos simulados, historial, selector de temas y la identificación de vista conceptual. El tratamiento visual se limita al hero; las terminales de los diálogos mantienen su apariencia. Aproximación al diseño de referencia pendiente de aceptación visual.
+
 ## Pendientes
 
 Paleta y tipografía definitivas, logotipo, tokens, breakpoints, tamaños, motion, estados de componentes, assets de producción y especificaciones por página. La estética de la shell deberá adaptarse a ANSI/VT y al emulador anfitrión sin imponer efectos web ni contaminar salidas redirigidas.
