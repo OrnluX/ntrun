@@ -77,7 +77,7 @@ Para tareas pequeñas, aplicar el protocolo proporcionalmente, sin imponer infor
 - Código, identificadores, nombres de archivos y commits en inglés. Documentación técnica, educativa, instrucciones de agentes y sitio web en español. Comandos y mensajes de la shell en inglés inicialmente.
 - UTF-8, finales de línea LF, Markdown para documentación, Mermaid/SVG para diagramas y PNG/WebP para maquetas. No reformatear archivos ajenos a la tarea.
 - Conventional Commits en inglés; scopes sugeridos: `shell`, `website`, `lab`, `docs`, `design`, `infra`. `lab` como tipo adicional propio cuando corresponda.
-- SemVer para versiones publicadas. Rama estable aprobada: `main`; mientras no se ejecute y verifique el renombrado autorizado, respetar la rama real del repositorio (`master` en su fundación). Ramas de trabajo temporales por intervención cuando se autoricen.
+- SemVer para versiones publicadas. Rama estable: `main` (renombrado de `master` verificado el 2026-12-03). Ramas de trabajo temporales por intervención cuando se autoricen.
 - Licencia MIT del proyecto; revisar licencias y atribuciones de terceros por separado.
 
 ## 9. Documentación y validación

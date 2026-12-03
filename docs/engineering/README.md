@@ -17,4 +17,4 @@ La autoridad operativa reside en [AGENTS.md](../../AGENTS.md). Las decisiones ar
 
 Stack web y toolchain, MSRV, matriz definitiva de SO/arquitecturas, empaquetado e instalador, firma digital, presupuestos de rendimiento, herramientas de cobertura y auditoría de dependencias. Definirlas cuando existan requisitos y evidencia; no son bloqueos para aprender Rust ni crear el primer binario.
 
-El cambio de nombre de la rama principal a `main` fue aprobado, pero su ejecución y verificación se registran en [estado](../project/STATUS.md).
+El renombrado de la rama principal a `main` está completado y verificado; véase [estado](../project/STATUS.md).

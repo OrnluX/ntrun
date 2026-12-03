@@ -15,13 +15,13 @@ Cada área conserva su propio entorno de build. El laboratorio puede contener pa
 
 ## Git
 
-La rama estable aprobada es `main`, con ramas temporales por intervención cuando se justifiquen y estén autorizadas; no mantener una rama permanente de desarrollo por defecto. La rama efectiva se verifica antes de cada intervención. Durante el cambio de nombre, usar la rama actual hasta confirmar la migración.
+La rama estable es `main`, con ramas temporales por intervención cuando se justifiquen y estén autorizadas; no mantener una rama permanente de desarrollo por defecto. La rama efectiva se verifica antes de cada intervención.
 
 Conventional Commits en inglés (por ejemplo, `docs: describe execution model`, `feat(shell): add command history`, `fix(shell): preserve exit status`). El tipo local `lab` puede identificar experimentos. Mantener commits coherentes y pequeños sin dividir artificialmente una intervención.
 
 Secuencia: verificar instrucciones y HEAD, definir alcance, obtener autorización cuando corresponda, implementar, revisar diff, validar, actualizar documentación y publicar según AGENTS.md. Evitar reescrituras de historia y cambios ajenos; si la rama diverge, detener publicación y resolver explícitamente.
 
-La migración master a main se realizará mediante el renombrado de la rama existente en GitHub, no creando dos ramas permanentes. Tras confirmarla, actualizar clones locales y referencias documentales activas. Véase [GitHub: renombrar una rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
+La migración de `master` a `main` se realizó mediante el renombrado de la rama existente en GitHub, verificado el 2026-12-03 sin cambio del commit de referencia. Para clones antiguos, actualizar el nombre local y su upstream. Véase [GitHub: renombrar una rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
 
 ## Referencias
 

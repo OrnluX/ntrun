@@ -4,7 +4,7 @@ NTRUN es un proyecto público, personal y educativo con aspiraciones de calidad 
 
 Antes de intervenir, leer [AGENTS.md](AGENTS.md), las instrucciones de las áreas afectadas y la [documentación](docs/README.md). Para propuestas relevantes, explicar problema, alternativas, evidencia y riesgos antes de implementar.
 
-- Utilizar la rama acordada y cambios pequeños, revisables y coherentes. La rama estable objetivo aprobada es `main`; consultar el [estado](docs/project/STATUS.md) para conocer la rama efectiva durante la transición.
+- Utilizar la rama acordada y cambios pequeños, revisables y coherentes. La rama estable es `main`; consultar el [estado](docs/project/STATUS.md) para conocer la continuidad del proyecto.
 - Escribir código, identificadores y commits en inglés; documentación en español. Aplicar Conventional Commits y los formatos del repositorio.
 - Incorporar pruebas de regresión para defectos reproducibles, validar el alcance y documentar cambios de comportamiento. No incluir secretos, artefactos de compilación ni recursos de terceros sin derechos suficientes.
 - No resolver automáticamente los ejercicios del mantenedor, ni introducir dependencias, cambios arquitectónicos o ampliaciones de alcance sin aprobación.
