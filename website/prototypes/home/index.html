@@ -177,17 +177,18 @@ initTerminal($('[data-terminal]'));
 const layers=[['Parser','Transformará comandos en tokens y estructuras interpretables. La gramática se diseñará y comprobará progresivamente.'],['Execution','Resolverá comandos y coordinará procesos, argumentos, entorno y códigos de salida.'],['Pipelines','Conectarán flujos de datos entre comandos. Texto, bytes y datos estructurados son objetivos de diseño.'],['OS Interface','Aislará la integración con APIs de Windows y una futura portabilidad a Linux.']];
 function initArchitecture(root){
  const buttons=[...root.querySelectorAll('[data-layer]')],plates=[...root.querySelectorAll('.plate')],connectors=[...root.querySelectorAll('.arch-connector')],description=$('#layer-description');
- let selected=0,observer=null;
+ let selected=0,intersecting=false;
  const motion=matchMedia('(prefers-reduced-motion: reduce)');
  function paint(index){
   buttons.forEach(b=>b.classList.toggle('is-highlighted',Number(b.dataset.layer)===index));
   [...plates,...connectors].forEach(el=>el.classList.toggle('on',Number(el.dataset.index)===index));
  }
- function finishAssembly(){observer?.disconnect();observer=null;root.classList.remove('assembly-pending','assembly-running');}
+ function finishAssembly(){root.classList.remove('assembly-pending','assembly-running');}
+ function armAssembly(){finishAssembly();if(!motion.matches&&!root.contains(document.activeElement))root.classList.add('assembly-pending');}
  function startAssembly(){
   if(!root.classList.contains('assembly-pending'))return;
-  observer?.disconnect();observer=null;root.classList.remove('assembly-pending');
-  if(!motion.matches)root.classList.add('assembly-running');
+  root.classList.remove('assembly-pending');
+  if(!motion.matches&&!root.contains(document.activeElement))root.classList.add('assembly-running');
  }
  function select(index){
   if(!layers[index])return;
@@ -202,10 +203,14 @@ function initArchitecture(root){
  buttons.forEach(b=>{const index=Number(b.dataset.layer);bind(b,index);b.addEventListener('focus',()=>{if(root.classList.contains('assembly-pending'))finishAssembly();paint(index);});b.addEventListener('blur',()=>paint(selected));});
  plates.forEach(el=>bind(el,Number(el.dataset.index)));
  root.addEventListener('animationend',e=>{if(e.animationName==='arch-connect'&&e.target.matches('.arch-connector[data-index="3"]'))finishAssembly();});
- motion.addEventListener('change',e=>{if(e.matches)finishAssembly();});
- if(!motion.matches&&'IntersectionObserver' in window){
-  observer=new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting&&entry.intersectionRatio>=.25))startAssembly();},{threshold:.25});
-  root.classList.add('assembly-pending');observer.observe(root);
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{for(const entry of entries){
+   intersecting=entry.isIntersecting;
+   if(!intersecting)armAssembly();
+   else if(entry.intersectionRatio>=.25)startAssembly();
+  }},{threshold:[0,.25]});
+  armAssembly();observer.observe(root);
+  motion.addEventListener('change',e=>{if(e.matches)finishAssembly();else if(!intersecting)armAssembly();});
  }
 }
 initArchitecture($('#arquitectura'));
