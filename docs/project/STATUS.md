@@ -14,7 +14,7 @@
 - Cierre de F00.7 publicado y verificado en `52fa76d9aa62bb55f1ea638f53deb073de5c749e` (base de F00.8).
 - Estándares y configuración F00.8 publicados en `079bf0898adb3afde10726bc2e11837ca0528171`.
 - Cierre de F00.8 publicado y verificado en `787cede6d120a07a8d074c9cab2162bd471a6d72` (base de F00.9).
-- No hay evidencia de paquete Cargo, código fuente de shell, framework web, CI, tests o benchmarks ejecutados. No existen funcionalidades publicables como implementadas.
+- No hay evidencia de paquete Cargo, código fuente de shell, framework web, CI ni benchmarks reales. Existe un prototipo web navegable con comprobaciones focalizadas registradas, independiente de un frontend de producción. No existen funcionalidades de shell publicables como implementadas.
 
 ## Fundación
 
@@ -32,7 +32,7 @@
 
 ## Continuidad
 
-El mantenedor está estudiando Rust y ha solicitado conservar el carácter educativo de la shell. El sitio web puede avanzar independientemente como actividad recreativa. La dirección Cyberpunk Industrial y la variante verde de la home han sido seleccionadas como referencia visual; tokens, assets, textos definitivos y comportamiento aún no se especificaron. La [fundación de diseño](../design/README.md) y el [registro de la maqueta](../design/website/pages/home/MOCKUPS.md) documentan la selección y huella del PNG original; la imagen está incorporada y su blob Git coincide con el original.
+El mantenedor está estudiando Rust y ha solicitado conservar el carácter educativo de la shell. El sitio web puede avanzar independientemente como actividad recreativa. La dirección Cyberpunk Industrial y la variante verde de la home son la referencia visual. La composición del prototipo navegable fue aceptada el 2026-12-03; su [cierre DESIGN](../design/ART_DIRECTION.md#cierre-de-la-iteración-de-home--2026-12-03) registra las decisiones y los pendientes de producción. Los tokens, assets y contratos definitivos aún requieren especificación. La [fundación de diseño](../design/README.md) y el [registro de la maqueta](../design/website/pages/home/MOCKUPS.md) documentan la selección y huella del PNG original; la imagen está incorporada y su blob Git coincide con el original.
 
 El [registro inicial de ADR](../decisions/README.md) conserva las nueve decisiones ratificadas durante F00.6. F00.7 está cerrada. Los [estándares de ingeniería](../engineering/README.md) de F00.8 están aprobados y registrados; el renombrado a `main` fue verificado. F00.8 queda cerrada en alcance de definición y configuración. La [revisión integral F00.9](FOUNDATION_REVIEW.md) está cerrada. La próxima intervención es la etapa 00 de aprendizaje y shell, con verificación de la toolchain nativa; W01 puede avanzar de forma independiente. No inicializar Cargo ni un framework web antes de la etapa y autorización correspondientes. El aprendizaje técnico sigue el [roadmap educativo](../roadmap/LEARNING.md); el producto y sitio tienen sus planes independientes.
 

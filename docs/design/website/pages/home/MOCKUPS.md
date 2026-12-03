@@ -24,6 +24,10 @@ La gráfica comparativa y la versión de shell visibles son ilustrativas. No hay
 
 Desde el 2026-12-03 se mantiene una sola [home navegable](../../../../../website/prototypes/home/index.html), con su [fondo WebP](../../../../../website/prototypes/home/assets/ntrun-hero-industrial.webp). Su estado inicial tras la consolidación coincide byte a byte con HOME-V003 (HTML: blob `f49e1e137fd36849561ec699c4b5879bf1f3edb7`; WebP: blob `a80cc9ede820a430c092c6e404e9b576daa50344`). Las carpetas V001–V003 se retiran del árbol actual; sus archivos permanecen accesibles en los commits históricos enlazados a continuación. El PNG conceptual original no se modifica. No se crean directorios ni registros separados para ajustes menores; se aplica el [criterio de organización y versionado](../../../README.md#organización-y-versionado). La consolidación es estructural, sin cambio funcional o visual; no constituye una nueva versión de diseño. La ruta relativa del asset se conserva; la apertura local tras el traslado queda pendiente de smoke del mantenedor.
 
+## Estado aceptado del prototipo de trabajo — 2026-12-03
+
+El mantenedor aprobó el resultado de la iteración creativa de la home y solicitó su cierre tras el ajuste de previsualización de temas y scroll de diálogos. Referencia navegable aceptada: [26576a7](https://github.com/OrnluX/ntrun/commit/26576a78a455bfbb7d4544090ec7f69217cc29e7). La composición incluye header, hero, terminal, características, arquitectura, rendimiento ilustrativo, experiencias y footer; los temas globales son parte del prototipo. Consultar [dirección artística](../../../ART_DIRECTION.md#cierre-de-la-iteración-de-home--2026-12-03) para decisiones y pendientes. No se crea una nueva variante ni carpeta. Los registros V001–V003 siguientes son históricos. La apertura local del prototipo vigente fue observada mediante capturas y feedback del mantenedor; no equivale a una validación exhaustiva responsive, cross-browser, accesibilidad o producción.
+
 ## Historial — HOME-V001
 
 - Estado: referencia interactiva preservada en modo DESIGN, no frontend de producción ni especificación definitiva.

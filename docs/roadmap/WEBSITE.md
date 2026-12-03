@@ -1,6 +1,6 @@
 # Roadmap del sitio web
 
-Actividad recreativa paralela al aprendizaje. No requiere que el núcleo de la shell esté implementado. Estado al 2026-12-02: exploración visual y selección de una referencia conceptual verde Cyberpunk Industrial; sin frontend ni framework verificados.
+Actividad recreativa paralela al aprendizaje. No requiere que el núcleo de la shell esté implementado. Estado al 2026-12-03: composición principal de la home navegable aceptada en modo DESIGN; sin frontend de producción ni framework seleccionados.
 
 ## Dirección aprobada
 
@@ -20,7 +20,11 @@ Sitio en español, estética Cyberpunk Industrial con influencia Matrix, predomi
 | W07 | Distribución/descargas, releases y publicación cuando exista un producto verificable. |
 | W08 | Validación de rendimiento web, accesibilidad, regresiones y mantenimiento continuo. |
 
-La numeración W es una propuesta de organización, no etapas ya aprobadas como secuencia rígida. La terminal interactiva, Matrix rain ambiental, arquitectura interactiva, Performance Lab, Theme Playground y Dev Log fueron aceptados como ideas de producto web, no implementaciones. El contenido público puede distinguir entre disponible, experimental y planificado; no inventar cifras, comandos soportados ni enlaces de descarga.
+La numeración W es una propuesta de organización, no etapas ya aprobadas como secuencia rígida. La terminal interactiva, Matrix rain ambiental, arquitectura interactiva, Performance Lab, Theme Playground y Dev Log fueron aceptados como ideas de producto web y cuentan con demostraciones en la maqueta, no implementaciones de producción. El contenido público puede distinguir entre disponible, experimental y planificado; no inventar cifras, comandos soportados ni enlaces de descarga.
+
+## Continuidad de diseño
+
+La iteración creativa de la home queda cerrada en alcance de prototipo, con aceptación del mantenedor. Consultar el [cierre de dirección artística](../design/ART_DIRECTION.md#cierre-de-la-iteración-de-home--2026-12-03). W01 y W02 continúan abiertos para sistematización de tokens/componentes, especificaciones y validación responsive y de accesibilidad. Se puede avanzar en el diseño de páginas internas a partir de esta base, empezando por la que el mantenedor elija; no implica adelantar su implementación de producción ni seleccionar stack. Mantener el desarrollo de la shell independiente.
 
 ## Referencias aportadas
 
