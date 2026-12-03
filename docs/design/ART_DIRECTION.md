@@ -21,6 +21,10 @@ Se aprobaron como conceptos de sitio la terminal interactiva simulada, Matrix ra
 
 La ambientación debe ser compatible con legibilidad, accesibilidad, teclado, foco visible, contraste y reducción de movimiento. Los efectos no deben obligar a mantener trabajo constante de CPU/GPU. El contenido público distinguirá objetivos, simulaciones y resultados reales; las cifras de la maqueta son ilustrativas.
 
+## Tipografía del prototipo navegable
+
+Combinación aprobada para explorar la fidelidad al concepto original (2026-12-03): Oxanium para títulos, navegación y logotipo textual; IBM Plex Mono para párrafos, terminal, botones e indicadores técnicos. Las familias son una aproximación visual, no una identificación exacta de la tipografía generada en la imagen. Se alojan localmente en `website/prototypes/home/assets/fonts/`, sin CDN ni dependencias de npm. Oxanium variable 200–800 procede de [Google Fonts](https://github.com/google/fonts/tree/main/ofl/oxanium) en TTF (blob `ead485c7bf517197db91ef657614ac37d8007775`); IBM Plex Mono 400 y 700, de [IBM Plex](https://github.com/IBM/plex/tree/master/packages/plex-mono/fonts/split/woff2), usa los WOFF2 Latin1 originales (blobs `2fdc4b550f9be2dccb63b410adad1967bf6ed30d` y `bf0ed760db8037cefb01390f22172b5d6ce99ac8`), con fallback para otros caracteres. Ambas licencias SIL OFL 1.1 se conservan junto a los archivos. La conversión de Oxanium a WOFF2 y la aceptación visual con las fuentes reales quedan pendientes; los tamaños y pesos definitivos se ajustarán durante el diseño, sin declararlos cerrados.
+
 ## Pendientes
 
 Paleta y tipografía definitivas, logotipo, tokens, breakpoints, tamaños, motion, estados de componentes, assets de producción y especificaciones por página. La estética de la shell deberá adaptarse a ANSI/VT y al emulador anfitrión sin imponer efectos web ni contaminar salidas redirigidas.
