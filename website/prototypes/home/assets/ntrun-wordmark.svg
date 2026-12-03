@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 230 44">
+  <title>NTRUN</title>
+  <defs>
+    <linearGradient id="word" gradientUnits="userSpaceOnUse" x1="67" y1="0" x2="203" y2="0">
+      <stop stop-color="#28eaaa"/>
+      <stop offset=".23" stop-color="#9af5d9"/>
+      <stop offset=".49" stop-color="#e5f3ee"/>
+      <stop offset="1" stop-color="#d9efe7"/>
+    </linearGradient>
+  </defs>
+  <g fill="#20ecaa">
+    <path d="M16 3h5L6 35H1z"/>
+    <path d="m28 10 15 9v4l-15 9-2-4 12-7-12-7z"/>
+  </g>
+  <g fill="url(#word)" fill-rule="evenodd">
+    <path d="M67 3h6l10 22V3h6v32h-6L73 13v22h-6z"/>
+    <path d="M94 3h24v6h-9v26h-6V9h-9z"/>
+    <path d="M123 3h15l7 7v10l-6 6 7 9h-7l-9-11h-1v11h-6zm6 6v10h7l3-3v-4l-3-3z"/>
+    <path d="M150 3h6v23l3 3h7l3-3V3h6v25l-7 7h-11l-7-7z"/>
+    <path d="M181 3h6l10 22V3h6v32h-6l-10-22v22h-6z"/>
+  </g>
+  <path fill="#63f4b4" d="M207 36h23v6h-23z"/>
+</svg>
