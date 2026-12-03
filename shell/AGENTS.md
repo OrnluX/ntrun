@@ -35,17 +35,9 @@ Los objetivos exploratorios del proyecto (arranque en caliente <20 ms, memoria p
 
 ## 5. Validación
 
-Cuando el paquete exista y la toolchain esté disponible, aplicar el gate inicial aprobado en [TESTING.md](../docs/engineering/TESTING.md), desde `shell/`:
+Cuando el paquete exista y la toolchain esté disponible, ejecutar desde `shell/` el [gate inicial aprobado en TESTING.md](../docs/engineering/TESTING.md), fuente canónica de sus comandos, orden y criterios. No duplicar la lista aquí.
 
-```powershell
-cargo fmt --all -- --check
-cargo check --all-targets --locked
-cargo clippy --all-targets --locked -- -D warnings
-cargo test --locked
-cargo build --release --locked
-```
-
-Estos comandos constituyen el gate inicial aprobado; no ejecutarlos en modo estrictamente read-only si generan archivos o ejecutan código no autorizado. El uso de `--locked` requiere un `Cargo.lock` existente y coherente. No regenerar el lockfile para ocultar fallos. Agregar pruebas específicas de errores, límites, Unicode, quoting, EOF, procesos y compatibilidad conforme se implementen. No desactivar lints ni debilitar tests para obtener PASS. Registrar comandos y resultados reales.
+Los comandos del gate pueden generar artefactos; no ejecutarlos en modo estrictamente read-only si generan archivos o ejecutan código no autorizado. El uso de `--locked` requiere un `Cargo.lock` existente y coherente. No regenerar el lockfile para ocultar fallos. Agregar pruebas específicas de errores, límites, Unicode, quoting, EOF, procesos y compatibilidad conforme se implementen. No desactivar lints ni debilitar tests para obtener PASS. Registrar comandos y resultados reales.
 
 ## 6. Referencias
 

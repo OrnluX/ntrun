@@ -1,6 +1,6 @@
 # Estado y continuidad
 
-**Fecha de corte de la evidencia:** 2026-12-03. **Etapa:** fundación F00, previa al primer paquete Cargo.
+**Fecha de corte de la evidencia:** 2026-12-03. **Etapa:** fundación F00 cerrada; preparación de la etapa educativa 00, previa al primer paquete Cargo.
 
 ## Repositorio
 
@@ -13,6 +13,7 @@
 - Fundación de diseño publicada en `5314ddfb78bfea28eea2a6c80c5ba8f4e5854dc5`; PNG original incorporado y verificado en `f845e9dfbc049838b3ddece8b2e7f898f694084e`.
 - Cierre de F00.7 publicado y verificado en `52fa76d9aa62bb55f1ea638f53deb073de5c749e` (base de F00.8).
 - Estándares y configuración F00.8 publicados en `079bf0898adb3afde10726bc2e11837ca0528171`.
+- Cierre de F00.8 publicado y verificado en `787cede6d120a07a8d074c9cab2162bd471a6d72` (base de F00.9).
 - No hay evidencia de paquete Cargo, código fuente de shell, framework web, CI, tests o benchmarks ejecutados. No existen funcionalidades publicables como implementadas.
 
 ## Fundación
@@ -26,13 +27,13 @@
 | F00.5 | Cerrada | Índice, cinco documentos de proyecto y tres roadmaps incorporados en el commit de fundación documental. |
 | F00.6 | Cerrada | Nueve ADR aceptados, índice y plantilla incorporados; validación documental, no funcional. |
 | F00.7 | Cerrada | Dirección artística, identidad, referencias y maqueta original versionada; integridad Git verificada. |
-| F00.8 | Cerrada | Estándares, configuración y guía de contribución versionados; rama `main` verificada. Validación local de configuración pendiente de F00.9. |
-| F00.9 | Pendiente | Revisión integral y cierre de la fundación. |
+| F00.8 | Cerrada | Estándares, configuración y guía de contribución versionados; rama `main` verificada. Pruebas aisladas de Git realizadas en F00.9; aplicación en Windows y editor real pendiente. |
+| F00.9 | Cerrada | [Revisión integral y resolución de FND-01 a FND-04](FOUNDATION_REVIEW.md). |
 
 ## Continuidad
 
 El mantenedor está estudiando Rust y ha solicitado conservar el carácter educativo de la shell. El sitio web puede avanzar independientemente como actividad recreativa. La dirección Cyberpunk Industrial y la variante verde de la home han sido seleccionadas como referencia visual; tokens, assets, textos definitivos y comportamiento aún no se especificaron. La [fundación de diseño](../design/README.md) y el [registro de la maqueta](../design/website/pages/home/MOCKUPS.md) documentan la selección y huella del PNG original; la imagen está incorporada y su blob Git coincide con el original.
 
-El [registro inicial de ADR](../decisions/README.md) conserva las nueve decisiones ratificadas durante F00.6. F00.7 está cerrada. Los [estándares de ingeniería](../engineering/README.md) de F00.8 están aprobados y registrados; el renombrado a `main` fue verificado. F00.8 queda cerrada en alcance de definición y configuración. La siguiente etapa es F00.9, revisión integral de la fundación. No inicializar Cargo ni un framework web antes de la etapa y autorización correspondientes. El aprendizaje técnico sigue el [roadmap educativo](../roadmap/LEARNING.md); el producto y sitio tienen sus planes independientes.
+El [registro inicial de ADR](../decisions/README.md) conserva las nueve decisiones ratificadas durante F00.6. F00.7 está cerrada. Los [estándares de ingeniería](../engineering/README.md) de F00.8 están aprobados y registrados; el renombrado a `main` fue verificado. F00.8 queda cerrada en alcance de definición y configuración. La [revisión integral F00.9](FOUNDATION_REVIEW.md) está cerrada. La próxima intervención es la etapa 00 de aprendizaje y shell, con verificación de la toolchain nativa; W01 puede avanzar de forma independiente. No inicializar Cargo ni un framework web antes de la etapa y autorización correspondientes. El aprendizaje técnico sigue el [roadmap educativo](../roadmap/LEARNING.md); el producto y sitio tienen sus planes independientes.
 
 Los agentes deben verificar el HEAD actual y las instrucciones vigentes al retomar una tarea. Los hashes anteriores son evidencia histórica, no una afirmación de HEAD futuro.

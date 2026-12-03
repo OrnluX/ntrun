@@ -11,6 +11,7 @@ Este índice organiza las fuentes de verdad del proyecto. La documentación se e
 | [Principios](project/PRINCIPLES.md) | Criterios transversales de ingeniería y aprendizaje. |
 | [Glosario](project/GLOSSARY.md) | Terminología común. |
 | [Estado](project/STATUS.md) | Continuidad, fundación y pendientes reales. |
+| [Revisión de fundación](project/FOUNDATION_REVIEW.md) | Evidencia de F00.9, hallazgos y cierre. |
 | [Registro de decisiones (ADR)](decisions/README.md) | Justificación, consecuencias y trazabilidad de decisiones arquitectónicas. |
 | [Diseño](design/README.md) | Dirección artística, identidad, referencias y registro de maquetas. |
 | [Ingeniería](engineering/README.md) | Desarrollo, código, pruebas, rendimiento, dependencias y releases. |
