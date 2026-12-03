@@ -117,6 +117,40 @@
 .architecture-copy .btn:hover::before,.architecture-copy .btn:focus-visible::before{background:#69ffc1}
 .architecture-copy .btn:hover::after{background:#09241a}
 .architecture .stack .plate.on{filter:drop-shadow(0 0 2px #00f68d88) drop-shadow(0 0 5px #00ff8633)}
+/* Performance preview: synthetic values, finite viewport-triggered fill. */
+.perf .perf-row{grid-template-columns:minmax(0,1fr) minmax(0,1.45fr) 52px;gap:8px;align-items:center;margin:9px 0;font-size:clamp(10px,.83vw,12px)}
+.perf .perf-row>span:first-child{overflow-wrap:anywhere}
+.perf .perf-value{font-variant-numeric:tabular-nums;white-space:nowrap;color:#c4d7ce}
+.perf .track{height:11px;background:#10221a;overflow:visible;border:1px solid #254437;box-shadow:inset 0 1px 2px #0007}
+.perf .track::after{content:none}
+.perf .perf-row:first-of-type .track{border-left:1px solid #254437}
+.perf .perf-fill{display:block;width:var(--fill);height:100%;position:relative;background:linear-gradient(90deg,#246f4d,#56ac7a);box-shadow:0 0 4px #4dc48635;transform-origin:left center}
+.perf .perf-fill::after{content:'';position:absolute;inset:0 0 0 auto;width:1px;background:#c4f5d3;opacity:.7}
+.perf .perf-ntrun .perf-fill{background:linear-gradient(90deg,#009b58,#35ff9e);box-shadow:0 0 6px #00f58a77}
+.perf .perf-ntrun>span{color:var(--green);font-weight:700}
+.perf .perf-note{line-height:1.45}
+.perf .perf-note .rain-toggle{color:var(--green);padding:2px 0}
+.perf.perf-pending .perf-fill{transform:scaleX(0)}
+.perf.perf-running .perf-fill{animation:perf-fill-in 580ms cubic-bezier(.2,.75,.25,1) both;animation-delay:calc(var(--bar-i)*65ms)}
+@keyframes perf-fill-in{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.perf .perf-fill{animation:none!important;transform:none!important}}
+/* Footer: compact angular industrial chassis, existing controls preserved. */
+.footer{--footer-cut:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);position:relative;isolation:isolate;border:0;background:none;display:grid;grid-template-columns:auto auto minmax(0,1fr) auto auto;align-items:center;gap:clamp(10px,1.45vw,24px);padding:9px clamp(16px,2.2vw,34px);margin:clamp(42px,5vw,76px) 12px 18px;min-height:56px;filter:drop-shadow(0 0 4px #00e99030)}
+.footer::before,.footer::after{content:'';position:absolute;z-index:-1;pointer-events:none;clip-path:var(--footer-cut)}
+.footer::before{inset:0;background:linear-gradient(115deg,#74e5ac,#235e46 20%,#1a4133 70%,#5ed49c)}
+.footer::after{inset:1px;background:linear-gradient(110deg,#072218,#020b08 22%,#030d09 77%,#072218)}
+.footer .logo{display:block;width:clamp(118px,12vw,168px);line-height:0}
+.footer .logo img{display:block;width:100%;height:auto}
+.footer .stripes{display:block;width:clamp(28px,4vw,62px);height:18px;background:repeating-linear-gradient(125deg,#27a66e 0 7px,transparent 7px 12px);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%);opacity:.8}
+.footer small{text-align:center;color:#a7c4b5;font-size:clamp(9px,.72vw,11px);line-height:1.5;overflow-wrap:anywhere}
+.footer-actions{display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap}
+.footer-actions .repo{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;color:#c6e4d6}
+.footer-actions .repo svg{display:block;width:19px;height:19px;fill:currentColor}
+.footer-actions .repo:hover{color:var(--green)}
+.footer-actions .rain-toggle{min-height:32px;padding:5px 7px;border-left:1px solid #245441}
+@media(max-width:1000px){.footer{grid-template-columns:auto 1fr auto auto}.footer small{grid-column:1/-1;grid-row:2}.footer .stripes:last-child{grid-column:4;grid-row:1}}
+@media(max-width:760px){.footer{grid-template-columns:auto 1fr;gap:7px 12px;padding:12px 16px;margin-top:40px}.footer .stripes{display:none}.footer-actions{justify-self:end}.footer small{grid-column:1/-1}}
+@media(max-width:420px){.footer{grid-template-columns:minmax(0,1fr);justify-items:center}.footer small{grid-column:1;grid-row:3}.footer-actions{justify-self:center}}
 </style></head><body><a class="skip" href="#main">Saltar al contenido</a><div class="site"><svg class="scene" aria-hidden="true" viewBox="0 0 1200 1312" preserveAspectRatio="xMidYMin slice" xmlns="http://www.w3.org/2000/svg"><defs>
 <linearGradient id="wallL" x1="0" x2="1" y1="0" y2=".4"><stop stop-color="#101614"/><stop offset=".45" stop-color="#394039"/><stop offset="1" stop-color="#071513"/></linearGradient>
 <linearGradient id="wallR" x1="0" x2="1"><stop stop-color="#081814"/><stop offset=".6" stop-color="#36423e"/><stop offset="1" stop-color="#101b1c"/></linearGradient>
@@ -179,9 +213,9 @@
 <g class="arch-connector" data-index="1" style="--layer-i:1" pointer-events="none"><path class="connector-line" pathLength="1" d="M102 89H129L149.13 106H159.13" fill="none"/><circle class="connector-halo" cx="153.13" cy="106" r="5.5"/><circle class="connector-node" cx="153.13" cy="106" r="2.4"/></g>
 <g class="arch-connector" data-index="2" style="--layer-i:2" pointer-events="none"><path class="connector-line" pathLength="1" d="M102 135H131L154.26 152H164.26" fill="none"/><circle class="connector-halo" cx="158.26" cy="152" r="5.5"/><circle class="connector-node" cx="158.26" cy="152" r="2.4"/></g>
 <g class="arch-connector" data-index="3" style="--layer-i:3" pointer-events="none"><path class="connector-line" pathLength="1" d="M124 181H138L159.39 198H169.39" fill="none"/><circle class="connector-halo" cx="163.39" cy="198" r="5.5"/><circle class="connector-node" cx="163.39" cy="198" r="2.4"/></g>
-</svg></div><div class="architecture-copy"><span class="tag">// ARQUITECTURA</span><h2>Diseñada para el control.</h2><p id="layer-description" aria-live="polite">Un núcleo modular, simple y eficiente. El analizador transformará comandos en una estructura interpretable.</p><button class="btn compact" data-open="architecture">Explorar arquitectura ↗</button></div><div class="perf" id="rendimiento"><span class="tag">// RENDIMIENTO (CONCEPTO)</span><div class="perf-row"><span>NTRUN (Rust)</span><div class="track"></div><span>Sin medir</span></div><div class="perf-row"><span>PowerShell 7</span><div class="track"></div><span>Sin medir</span></div><div class="perf-row"><span>CMD</span><div class="track"></div><span>Sin medir</span></div><div class="perf-row"><span>Bash (WSL)</span><div class="track"></div><span>Sin medir</span></div><div class="perf-row"><span>Nushell</span><div class="track"></div><span>Sin medir</span></div><p class="perf-note">ⓘ Arranque: menor es mejor. Comparativa pendiente de mediciones reproducibles. <button class="rain-toggle accent" data-open="performance">Ver método ↗</button></p></div></div></section>
+</svg></div><div class="architecture-copy"><span class="tag">// ARQUITECTURA</span><h2>Diseñada para el control.</h2><p id="layer-description" aria-live="polite">Un núcleo modular, simple y eficiente. El analizador transformará comandos en una estructura interpretable.</p><button class="btn compact" data-open="architecture">Explorar arquitectura ↗</button></div><div class="perf" id="rendimiento" aria-describedby="perf-disclaimer"><span class="tag">// RENDIMIENTO (DATOS FICTICIOS)</span><div class="perf-row perf-ntrun" style="--fill:10%;--bar-i:0"><span>NTRUN (Rust)</span><div class="track" aria-hidden="true"><span class="perf-fill"></span></div><span class="perf-value">24 ms</span></div><div class="perf-row" style="--fill:100%;--bar-i:1"><span>PowerShell 7</span><div class="track" aria-hidden="true"><span class="perf-fill"></span></div><span class="perf-value">240 ms</span></div><div class="perf-row" style="--fill:20%;--bar-i:2"><span>CMD</span><div class="track" aria-hidden="true"><span class="perf-fill"></span></div><span class="perf-value">48 ms</span></div><div class="perf-row" style="--fill:75%;--bar-i:3"><span>Bash (WSL)</span><div class="track" aria-hidden="true"><span class="perf-fill"></span></div><span class="perf-value">180 ms</span></div><div class="perf-row" style="--fill:40%;--bar-i:4"><span>Nushell</span><div class="track" aria-hidden="true"><span class="perf-fill"></span></div><span class="perf-value">96 ms</span></div><p class="perf-note" id="perf-disclaimer">ⓘ Arranque ilustrativo (menor es mejor). Valores ficticios, no son benchmarks. <button class="rain-toggle accent" data-open="performance">Ver método ↗</button></p></div></div></section>
 <section class="experiences wrap" aria-label="Experiencias del sitio"><a href="#playground" class="experience frame" data-open="playground"><div class="inside"><div class="art" aria-hidden="true"><img src="assets/ntrun-playground.webp" width="800" height="450" loading="lazy" decoding="async" alt=""></div><div class="card-content"><h3>Playground</h3><p>Prueba la simulación de la shell en tu navegador.</p><span class="arrow">→</span></div></div></a><a href="#themes" class="experience frame" data-open="themes"><div class="inside"><div class="art" aria-hidden="true"><img src="assets/ntrun-themes.webp" width="800" height="450" loading="lazy" decoding="async" alt=""></div><div class="card-content"><h3>Explorador de temas</h3><p>Personaliza la apariencia y explora diferentes temas.</p><span class="arrow">→</span></div></div></a><a href="#performance" class="experience frame" data-open="performance"><div class="inside"><div class="art" aria-hidden="true"><img src="assets/ntrun-performance.webp" width="800" height="450" loading="lazy" decoding="async" alt=""><span class="art-label">GRÁFICO DECORATIVO</span></div><div class="card-content"><h3>Laboratorio de rendimiento</h3><p>Metodología, métricas y comparativas futuras.</p><span class="arrow">→</span></div></div></a><a href="#devlog" class="experience frame" data-open="devlog"><div class="inside"><div class="art" aria-hidden="true"><img src="assets/ntrun-devlog.webp" width="800" height="450" loading="lazy" decoding="async" alt=""></div><div class="card-content"><h3>Diario de desarrollo</h3><p>Registro del progreso, decisiones y aprendizajes.</p><span class="arrow">→</span></div></div></a></section></div></main>
-<footer class="footer"><span class="stripes" aria-hidden="true">▰▰▰</span><a class="logo" href="#inicio"><span>/&gt;</span>NTRUN_</a><small>SHELL // RUST // WINDOWS // BASH // RENDIMIENTO // EXTENSIBLE</small><div><a href="https://github.com/OrnluX/ntrun" target="_blank" rel="noopener noreferrer">GitHub ↗</a> · <button class="rain-toggle" id="rain-toggle" aria-pressed="true">Matrix: ON</button> · <button class="rain-toggle" data-open="docs">MIT</button></div><span class="stripes" aria-hidden="true">▰▰▰</span></footer></div>
+<footer class="footer"><span class="stripes" aria-hidden="true"></span><a class="logo" href="#inicio" aria-label="NTRUN inicio"><img src="assets/ntrun-wordmark.svg" width="230" height="44" alt=""></a><small>SHELL // RUST // WINDOWS // BASH // RENDIMIENTO // EXTENSIBLE</small><div class="footer-actions"><a class="repo" href="https://github.com/OrnluX/ntrun" target="_blank" rel="noopener noreferrer" aria-label="Repositorio GitHub"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 496 512"><!--! Font Awesome Free 6.7.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2024 Fonticons, Inc. --><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a><button class="rain-toggle" id="rain-toggle" aria-pressed="true">Matrix: ON</button><button class="rain-toggle" data-open="docs" aria-label="Documentación y licencia MIT">MIT</button></div><span class="stripes" aria-hidden="true"></span></footer></div>
 <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-head"><div><span class="tag">// NTRUN_ / DESIGN</span><h2 id="modal-title"></h2></div><button class="close" aria-label="Cerrar">×</button></div><div class="dialog-body" id="modal-body"></div></dialog><div class="toast" id="toast" role="status" hidden></div>
 <script>
 'use strict';
@@ -231,6 +265,25 @@ function initArchitecture(root){
  }
 }
 initArchitecture($('#arquitectura'));
+function initPerformanceDemo(root){
+ if(!root||!('IntersectionObserver' in window))return;
+ const motion=matchMedia('(prefers-reduced-motion: reduce)');
+ let intersecting=false;
+ function finish(){root.classList.remove('perf-pending','perf-running');}
+ function arm(){finish();if(!motion.matches)root.classList.add('perf-pending');}
+ const observer=new IntersectionObserver(entries=>{for(const entry of entries){
+  intersecting=entry.isIntersecting;
+  if(!intersecting)arm();
+  else if(entry.intersectionRatio>=.25&&root.classList.contains('perf-pending')){
+   root.classList.remove('perf-pending');if(!motion.matches)root.classList.add('perf-running');
+  }
+ }},{threshold:[0,.25]});
+ root.addEventListener('animationend',e=>{if(e.animationName==='perf-fill-in'&&e.target.closest('.perf-row')===root.querySelector('.perf-row:last-of-type'))finish();});
+ motion.addEventListener('change',e=>{if(e.matches)finish();else if(!intersecting)arm();});
+ arm();observer.observe(root);
+}
+initPerformanceDemo($('#rendimiento'));
+
 const modal=$('#modal'), body=$('#modal-body'), title=$('#modal-title');let opener=null,toastTimer;
 function toast(message){const el=$('#toast');el.replaceChildren();const b=document.createElement('b');b.textContent='>_ DESIGN // ';el.append(b,document.createTextNode(message));el.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.hidden=true,3500);}
 const termMarkup=`<div class="terminal" data-terminal><div class="term-head"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><span>ntrun.exe</span></div><div class="term-body"><div class="term-output" role="log" aria-live="polite" aria-label="Salida de terminal"></div><form class="term-form"><span class="prompt">$</span><input aria-label="Comando de demostración" autocomplete="off" spellcheck="false" placeholder="help"><button type="submit" aria-label="Ejecutar comando simulado">↵</button></form></div></div>`;
