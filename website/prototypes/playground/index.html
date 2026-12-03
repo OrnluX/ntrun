@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>NTRUN_ // Terminal Playground · Prototipo DESIGN</title>
+  <link rel="stylesheet" href="../shared/site.css">
+  <link rel="stylesheet" href="playground.css">
+</head>
+<body data-page="playground">
+  <span id="site-recolor"></span>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <div class="site pg-site">
+    <div id="site-header"></div>
+    <main id="main" class="pg-main">
+      <section class="pg-intro">
+        <canvas class="rain" aria-hidden="true"></canvas>
+        <div>
+          <p class="tag">// NTRUN / ENTORNO INTERACTIVO</p>
+          <h1>Terminal Playground</h1>
+          <p>Tu entorno de experimentación. Explorá comandos, archivos virtuales y ejemplos.</p>
+        </div>
+        <span class="pg-simulation"><span aria-hidden="true">●</span> SIMULACIÓN LOCAL</span>
+      </section>
+      <section class="pg-workspace" aria-label="Espacio de trabajo">
+        <div class="pg-toolbar">
+          <span class="tag">01 // ESPACIO DE TRABAJO</span>
+          <span class="pg-environment">Proyecto de ejemplo (Rust)</span>
+          <div class="pg-actions">
+            <button class="btn compact" id="pg-files-toggle" aria-controls="pg-files" aria-expanded="true">Archivos</button>
+            <button class="btn compact" id="pg-tools-toggle" aria-controls="pg-tools" aria-expanded="true">Herramientas</button>
+            <button class="btn compact" data-open="themes" id="pg-theme">Tema: Matrix</button>
+            <button class="btn compact" id="pg-reset">↻ Reiniciar</button>
+            <button class="btn compact" id="pg-expand" aria-pressed="false">⛶ Expandir</button>
+          </div>
+        </div>
+        <div class="pg-columns" id="pg-columns">
+          <aside class="pg-panel pg-files" id="pg-files" aria-labelledby="pg-files-title">
+            <div class="pg-panel-heading"><h2 id="pg-files-title">Explorador de archivos</h2></div>
+            <div class="pg-tree" id="pg-tree" aria-label="Archivos virtuales"></div>
+            <div class="pg-file-foot">Sistema de archivos virtual</div>
+          </aside>
+          <section class="pg-panel pg-terminal" aria-labelledby="pg-terminal-title">
+            <div class="pg-terminal-head">
+              <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+              <h2 id="pg-terminal-title">ntrun.exe</h2>
+              <button class="pg-icon" id="pg-clear" aria-label="Limpiar terminal" title="Limpiar terminal">⌫</button>
+            </div>
+            <div class="pg-terminal-screen" id="pg-screen">
+              <div id="pg-output" role="log" aria-live="polite" aria-label="Salida de terminal"></div>
+              <div id="pg-prompt" class="pg-prompt"></div>
+              <form id="pg-form" class="pg-form">
+                <label for="pg-input" aria-hidden="true">$</label>
+                <input id="pg-input" aria-label="Comando simulado" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="512" placeholder=" ">
+                <button class="pg-icon" type="submit" aria-label="Ejecutar comando">↵</button>
+              </form>
+            </div>
+            <div class="pg-shortcuts">↑↓ Historial <span>Tab Completar</span> <span>Ctrl+L Limpiar</span></div>
+          </section>
+          <aside class="pg-panel pg-tools" id="pg-tools" aria-label="Herramientas">
+            <div class="pg-tabs" role="tablist" aria-label="Herramientas del Playground">
+              <button id="tab-commands" role="tab" aria-controls="pg-commands" aria-selected="true">Comandos</button>
+              <button id="tab-examples" role="tab" aria-controls="pg-examples" aria-selected="false" tabindex="-1">Ejemplos</button>
+              <button id="tab-challenges" role="tab" aria-controls="pg-challenges" aria-selected="false" tabindex="-1">Desafíos</button>
+              <button id="tab-session" role="tab" aria-controls="pg-session" aria-selected="false" tabindex="-1">Sesión</button>
+            </div>
+            <div class="pg-tool-content">
+              <section id="pg-commands" role="tabpanel" aria-labelledby="tab-commands"><input id="pg-search" type="search" aria-label="Buscar comando" placeholder="Buscar comando..."><div id="pg-command-list"></div></section>
+              <section id="pg-examples" role="tabpanel" aria-labelledby="tab-examples" hidden></section>
+              <section id="pg-challenges" role="tabpanel" aria-labelledby="tab-challenges" hidden><p class="tag">DESAFÍOS / CONCEPTO</p><p>01 · Reconocimiento: identificá el directorio actual y listá sus archivos.</p><p>02 · Navegación: entrá en src y regresá.</p><p>03 · Inspección: leé README.md.</p><small>La validación automática de objetivos se incorporará en una iteración posterior.</small></section>
+              <section id="pg-session" role="tabpanel" aria-labelledby="tab-session" hidden><dl id="pg-session-data"></dl></section>
+            </div>
+          </aside>
+        </div>
+        <div class="pg-status" aria-label="Estado de sesión"><span class="accent">● SESIÓN ACTIVA</span><span>FILESYSTEM: VIRTUAL</span><span id="pg-exit" role="status">EXIT CODE: 0</span><span>HOST ACCESS: DISABLED</span><span id="pg-theme-status">TEMA: MATRIX</span></div>
+      </section>
+      <p class="pg-note">Entorno simulado en el navegador. No se ejecuta NTRUN, Rust ni ningún comando del sistema anfitrión. Los archivos y respuestas son ficticios.</p>
+    </main>
+    <div id="site-footer"></div>
+  </div>
+  <div id="site-dialogs"></div>
+  <dialog id="pg-file-view" aria-labelledby="pg-file-title"><div class="dialog-head"><h2 id="pg-file-title"></h2><button class="close" id="pg-close-file" aria-label="Cerrar">×</button></div><div class="dialog-body"><pre id="pg-file-content"></pre></div></dialog>
+  <dialog id="pg-mobile-dialog" aria-labelledby="pg-mobile-title"><div class="dialog-head"><h2 id="pg-mobile-title">Herramientas</h2><button class="close" id="pg-mobile-close" aria-label="Cerrar">×</button></div><div id="pg-mobile-slot"></div></dialog>
+  <script src="../shared/chrome.js"></script>
+  <script src="../shared/site.js"></script>
+  <script src="workspace.js"></script>
+  <script src="playground.js"></script>
+</body>
+</html>
