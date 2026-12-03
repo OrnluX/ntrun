@@ -31,7 +31,7 @@ Las etapas pueden solaparse según necesidad; no son una promesa de paridad comp
 | Comando interno trivial | Menos de 1 ms. |
 | Servicios residentes propios obligatorios | 0. |
 
-Estas metas deben revisarse con unidades precisas, hardware real, escenarios comparables y alcance funcional equivalente. Separar emulador, intérprete y costes de WSL; medir distribuciones (p50/p95 y otras pertinentes). No comunicar superioridad frente a PowerShell, CMD, Nushell o Bash sin evidencia reproducible. La metodología definitiva corresponde a ingeniería (F00.8 y etapas posteriores).
+Estas metas deben revisarse con unidades precisas, hardware real, escenarios comparables y alcance funcional equivalente. Separar emulador, intérprete y costes de WSL; medir distribuciones (p50/p95 y otras pertinentes). No comunicar superioridad frente a PowerShell, CMD, Nushell o Bash sin evidencia reproducible. La [metodología inicial de rendimiento](../engineering/PERFORMANCE.md) está definida; los presupuestos definitivos se establecerán con evidencia.
 
 ## Proyectos para estudiar
 

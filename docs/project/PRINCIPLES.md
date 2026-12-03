@@ -19,4 +19,4 @@ Ciclo sugerido: objetivo concreto → conceptos nuevos → investigación → di
 
 Estética Cyberpunk Industrial con acento verde, legibilidad y accesibilidad. Evitar efectos permanentes costosos en la shell, respetar la salida no interactiva y no contaminar pipelines con decoración. En web, preservar contenido aprobado, reducir movimiento cuando corresponda y distinguir simulaciones de características reales. Verificar licencias de recursos externos antes de redistribuirlos.
 
-La autoridad, los modos de colaboración y las reglas de Git se rigen por [AGENTS.md](../../AGENTS.md). La metodología detallada de gates, benchmarks y releases se desarrollará en la etapa de estándares de ingeniería.
+La autoridad, los modos de colaboración y las reglas de Git se rigen por [AGENTS.md](../../AGENTS.md). La metodología inicial de gates, benchmarks y releases se encuentra en los [estándares de ingeniería](../engineering/README.md).

@@ -77,12 +77,12 @@ Para tareas pequeñas, aplicar el protocolo proporcionalmente, sin imponer infor
 - Código, identificadores, nombres de archivos y commits en inglés. Documentación técnica, educativa, instrucciones de agentes y sitio web en español. Comandos y mensajes de la shell en inglés inicialmente.
 - UTF-8, finales de línea LF, Markdown para documentación, Mermaid/SVG para diagramas y PNG/WebP para maquetas. No reformatear archivos ajenos a la tarea.
 - Conventional Commits en inglés; scopes sugeridos: `shell`, `website`, `lab`, `docs`, `design`, `infra`. `lab` como tipo adicional propio cuando corresponda.
-- SemVer para versiones publicadas. Rama estable objetivo: `main`; mientras no se autorice el cambio, respetar la rama real del repositorio (`master` en su fundación). Ramas de trabajo temporales por intervención cuando se autoricen.
+- SemVer para versiones publicadas. Rama estable aprobada: `main`; mientras no se ejecute y verifique el renombrado autorizado, respetar la rama real del repositorio (`master` en su fundación). Ramas de trabajo temporales por intervención cuando se autoricen.
 - Licencia MIT del proyecto; revisar licencias y atribuciones de terceros por separado.
 
 ## 9. Documentación y validación
 
-Consultar `docs/AGENTS.md` para la taxonomía y reglas específicas. La documentación humana debe contener la fuente de verdad de decisiones, contratos y procesos; estos archivos orientan el trabajo del agente, no sustituyen dicha documentación. Mientras se crea, las reglas aprobadas aquí se aplican sin inventar archivos ni estados.
+Consultar `docs/AGENTS.md` para la taxonomía y reglas específicas y [los estándares de ingeniería](docs/engineering/README.md) para desarrollo, validación y releases. La documentación humana debe contener la fuente de verdad de decisiones, contratos y procesos; estos archivos orientan el trabajo del agente, no sustituyen dicha documentación. Mientras se crea, las reglas aprobadas aquí se aplican sin inventar archivos ni estados.
 
 Distinguir propuesta, decisión aprobada, implementación y validación. Los ADR registran decisiones significativas y su justificación; no modificar su historia para ocultar cambios. No duplicar contratos en distintos documentos. Mantener roadmaps de aprendizaje, shell y sitio separados.
 

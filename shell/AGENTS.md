@@ -23,7 +23,7 @@ Usar Rust seguro por defecto. Modelar fallos recuperables con `Result` y ausenci
 
 Preferir ownership y borrowing comprensibles; no clonar para silenciar al compilador sin analizar el coste y la semántica. No imponer lifetimes, traits, generics o concurrencia donde no se necesitan. Mantener nombres claros, formato rustfmt y comentarios que expliquen decisiones o invariantes, no lo evidente.
 
-Toda incorporación de `unsafe` o FFI necesita justificación, revisión y autorización; encapsular la frontera, documentar precondiciones `SAFETY`, ownership, lifetime, ABI, errores y liberación de recursos. Tratar handles, procesos hijos, buffers, UTF-16, quoting, PATH, rutas, enlaces/reparse points, permisos, tokens y códigos de salida de acuerdo con sus contratos reales. Evitar concatenaciones inseguras y shell secundaria innecesaria. No elevar privilegios automáticamente. Proteger secretos en historial y logs. Probar operaciones destructivas únicamente con fixtures aisladas y autorización.
+`unsafe` está prohibido en el código inicial del producto. Toda excepción o incorporación de FFI necesita justificación, revisión y autorización; encapsular la frontera, documentar precondiciones `SAFETY`, ownership, lifetime, ABI, errores y liberación de recursos. Tratar handles, procesos hijos, buffers, UTF-16, quoting, PATH, rutas, enlaces/reparse points, permisos, tokens y códigos de salida de acuerdo con sus contratos reales. Evitar concatenaciones inseguras y shell secundaria innecesaria. No elevar privilegios automáticamente. Proteger secretos en historial y logs. Probar operaciones destructivas únicamente con fixtures aisladas y autorización.
 
 Conservar stdout y stderr, los códigos de salida y el modo no interactivo. No contaminar salidas redirigidas con decoración ANSI. Diseñar pipelines teniendo en cuenta streaming, backpressure, cancelación y deadlocks cuando corresponda.
 
@@ -35,7 +35,7 @@ Los objetivos exploratorios del proyecto (arranque en caliente <20 ms, memoria p
 
 ## 5. Validación
 
-Cuando el paquete exista y la toolchain esté disponible, usar como candidato de gate inicial, desde `shell/`:
+Cuando el paquete exista y la toolchain esté disponible, aplicar el gate inicial aprobado en [TESTING.md](../docs/engineering/TESTING.md), desde `shell/`:
 
 ```powershell
 cargo fmt --all -- --check
@@ -45,7 +45,7 @@ cargo test --locked
 cargo build --release --locked
 ```
 
-Estos comandos son una propuesta de validación hasta establecer el gate oficial; no ejecutarlos en modo estrictamente read-only si generan archivos o ejecutan código no autorizado. El uso de `--locked` requiere un `Cargo.lock` existente y coherente. No regenerar el lockfile para ocultar fallos. Agregar pruebas específicas de errores, límites, Unicode, quoting, EOF, procesos y compatibilidad conforme se implementen. No desactivar lints ni debilitar tests para obtener PASS. Registrar comandos y resultados reales.
+Estos comandos constituyen el gate inicial aprobado; no ejecutarlos en modo estrictamente read-only si generan archivos o ejecutan código no autorizado. El uso de `--locked` requiere un `Cargo.lock` existente y coherente. No regenerar el lockfile para ocultar fallos. Agregar pruebas específicas de errores, límites, Unicode, quoting, EOF, procesos y compatibilidad conforme se implementen. No desactivar lints ni debilitar tests para obtener PASS. Registrar comandos y resultados reales.
 
 ## 6. Referencias
 

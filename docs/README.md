@@ -13,6 +13,7 @@ Este índice organiza las fuentes de verdad del proyecto. La documentación se e
 | [Estado](project/STATUS.md) | Continuidad, fundación y pendientes reales. |
 | [Registro de decisiones (ADR)](decisions/README.md) | Justificación, consecuencias y trazabilidad de decisiones arquitectónicas. |
 | [Diseño](design/README.md) | Dirección artística, identidad, referencias y registro de maquetas. |
+| [Ingeniería](engineering/README.md) | Desarrollo, código, pruebas, rendimiento, dependencias y releases. |
 | [Roadmap de aprendizaje](roadmap/LEARNING.md) | Conocimientos, experimentos y evidencias educativas. |
 | [Roadmap de shell](roadmap/SHELL.md) | Evolución funcional y técnica del producto. |
 | [Roadmap web](roadmap/WEBSITE.md) | Evolución del diseño y sitio público. |
