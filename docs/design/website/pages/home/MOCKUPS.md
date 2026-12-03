@@ -20,6 +20,15 @@ Navegación horizontal angular en español, logotipo conceptual NTRUN_, hero con
 
 La gráfica comparativa y la versión de shell visibles son ilustrativas. No hay mediciones reales ni release verificada. La referencia no sustituye futuras especificaciones responsive, de accesibilidad, contenido definitivo, assets o interacción.
 
+## Prototipo navegable HOME-V001
+
+- Estado: referencia interactiva preservada en modo DESIGN, no frontend de producción ni especificación definitiva.
+- Fecha de incorporación: 2026-12-03. Procedencia: HTML generado durante la exploración visual y recuperado del archivo original entregado por el mantenedor.
+- Ruta: [index.html](../../../../../website/prototypes/home/v001/index.html). HTML autónomo, UTF-8/LF, 70550 bytes; SHA-256 `54ea5bb4b458f47918f9d1a0d5ac4dc1d2a9f0370b18beb1e5120d8397cea119`; blob Git `7e0cecbfe2a779936b4c73eb4872c2166b92eb5b`.
+- Preservar sin modificaciones; las iteraciones posteriores tendrán directorios correlativos (`v002`, etc.) solo cuando exista una variante concreta. El PNG conceptual anterior permanece intacto.
+- Validación de preservación: smoke en Chromium con Playwright, contenido local aislado y red bloqueada, viewports 1440 × 900 y 390 × 844, movimiento reducido. PASS en comandos simulados `pwd`, `echo`, comando desconocido y `clear`, capas de arquitectura, Playground, temas, selector de métrica y aviso de descargas no disponibles; menú móvil en el segundo viewport. Sin errores JavaScript de página ni desbordamiento horizontal observado. No equivale a auditoría visual, accesibilidad completa o gate de producción; enlaces externos y animación activa no verificados.
+- Las capturas WebP del prototipo no se incorporan en esta intervención. El stack web y sus gates de producción siguen pendientes; no se añaden dependencias ni funcionalidades al producto.
+
 ## Variantes previas
 
 Se exploraron una versión inicial en inglés, una versión en español y variantes ámbar, cian, magenta y roja, además de verde Matrix saturado. El mantenedor prefirió el verde industrial a la variante saturada; el cian quedó como exploración, no como color principal aprobado. No se incluyen imágenes de variantes descartadas en esta intervención.
