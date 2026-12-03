@@ -34,7 +34,7 @@ Los ajustes menores no necesitan ADR automáticamente; registrar los cambios don
 
 ## 4. Diseño e investigación
 
-Conservar procedencia, fecha/versión, estado y licencia conocida de referencias visuales; diferenciar recurso externo, mockup conceptual, variante y diseño aprobado. Las maquetas originales deben preservarse sin edición destructiva; las nuevas variantes tendrán identificadores/versiones distintos. No derivar tokens exactos, comportamiento de componentes o permisos de redistribución de una captura sin verificarlos.
+Conservar procedencia, fecha/versión, estado y licencia conocida de referencias visuales; diferenciar recurso externo, mockup conceptual, variante y diseño aprobado. Las referencias conceptuales originales deben preservarse sin edición destructiva; las variantes conceptuales sustancialmente distintas tendrán identificadores propios. Para prototipos navegables de trabajo, seguir el [criterio de organización y versionado](design/README.md#organización-y-versionado), utilizando Git para las iteraciones ordinarias. No derivar tokens exactos, comportamiento de componentes o permisos de redistribución de una captura sin verificarlos.
 
 En investigación, preferir fuentes oficiales y repositorios primarios; registrar enlaces y versiones o commits cuando sean relevantes. Distinguir cita, paráfrasis, deducción e hipótesis. Las observaciones de experimentos pertenecen a `lab/` y podrán enlazarse desde `research/`, sin duplicar evidencias. No publicar información sensible ni material de terceros sin verificar permisos.
 

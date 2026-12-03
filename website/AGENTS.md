@@ -12,7 +12,7 @@ La dirección aprobada es Cyberpunk Industrial con verde neón y estética de in
 
 - Respetar composición, jerarquía, contenido y dirección artística aprobados. Ante una modificación visual concreta, no cambiar el layout, textos, paleta u otros elementos no solicitados.
 - Usar geometría angular, marcos técnicos, superficies oscuras, acentos neón, indicadores de sistema y tipografía técnica según las especificaciones que se aprueben. Evitar añadir efectos por iniciativa propia.
-- Registrar propuestas, referencias, versiones de maquetas y estados de aprobación en `docs/design/`; no confundir inspiración con diseño definitivo.
+- Registrar decisiones relevantes, referencias y estados de aprobación en `docs/design/`; no confundir inspiración con diseño definitivo. Iterar en la misma ruta del prototipo navegable, utilizando Git como historial. Seguir el [criterio de organización y versionado](../docs/design/README.md#organización-y-versionado); no crear directorios o registros de versión por cada ajuste menor.
 - Mantener componentes, tokens y estados de interacción coherentes. Incorporar un design system a medida que existan patrones confirmados; no crear un catálogo completo de componentes vacíos.
 - Evaluar responsive, teclado, foco visible, lectores de pantalla, contraste, zoom y reducción de movimiento desde el diseño. No depender exclusivamente del color ni de hover para transmitir información. Los efectos glitch, CRT y Matrix rain deben ser prescindibles y no impedir lectura o interacción.
 
