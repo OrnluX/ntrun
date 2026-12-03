@@ -5,6 +5,7 @@ Decisiones aprobadas por el mantenedor el 2026-12-03 (F00.8). Aplicación progre
 | Documento | Responsabilidad |
 |---|---|
 | [Desarrollo](DEVELOPMENT.md) | Entorno, Git, configuración y ciclo de cambios. |
+| [Comandos del repositorio](REPOSITORY_COMMANDS.md) | Automatización de sincronización, validación y mantenimiento; catálogo propuesto. |
 | [Código](CODING_STANDARDS.md) | Rust idiomático, seguridad, errores y formato. |
 | [Pruebas y gates](TESTING.md) | Validaciones por área, regresiones y CI futura. |
 | [Rendimiento](PERFORMANCE.md) | Metodología, métricas y herramientas candidatas. |

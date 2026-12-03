@@ -23,6 +23,10 @@ Secuencia: verificar instrucciones y HEAD, definir alcance, obtener autorizació
 
 La migración de `master` a `main` se realizó mediante el renombrado de la rama existente en GitHub, verificado el 2026-12-03 sin cambio del commit de referencia. Para clones antiguos, actualizar el nombre local y su upstream. Véase [GitHub: renombrar una rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
 
+## Automatización de mantenimiento
+
+NTRUN dispondrá de comandos propios del repositorio para simplificar sincronización, validaciones y otras operaciones frecuentes. Consultar el [catálogo y contratos de mantenimiento](REPOSITORY_COMMANDS.md), que distingue las operaciones previstas de las implementadas. Estos comandos no pertenecen al intérprete de usuario ni sustituyen las reglas de Git o los gates obligatorios.
+
 ## Ciclo obligatorio y criterio de finalización de funcionalidades
 
 Aprobado por el mantenedor el 2026-12-03. Aplicable a cada funcionalidad nueva o modificada del producto y del sitio web, respetando los modos de colaboración y el carácter educativo del proyecto.
