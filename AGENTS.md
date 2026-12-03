@@ -86,7 +86,7 @@ Consultar `docs/AGENTS.md` para la taxonomía y reglas específicas y [los está
 
 Distinguir propuesta, decisión aprobada, implementación y validación. Los ADR registran decisiones significativas y su justificación; no modificar su historia para ocultar cambios. No duplicar contratos en distintos documentos. Mantener roadmaps de aprendizaje, shell y sitio separados.
 
-Ejecutar los gates vigentes de las áreas afectadas cuando existan y estén autorizados. Si no existe toolchain, código, CI o entorno suficiente, declarar `NO EJECUTADO` o `NO APLICA`, no `PASS`. No cerrar una intervención con inconsistencias relevantes ni presentar una comprobación parcial como validación integral. El cierre definitivo requiere satisfacer criterios de aceptación y registrar pendientes reales.
+Cumplir obligatoriamente el [ciclo de desarrollo y criterio de finalización](docs/engineering/DEVELOPMENT.md) y la [política de pruebas y gate integral](docs/engineering/TESTING.md). Cada funcionalidad nueva o modificada exige pruebas unitarias, documentación en su fuente canónica y ejecución del gate integral vigente antes de cerrarla o publicarla; aplicar las pruebas adicionales y excepciones justificadas exclusivamente según dichas fuentes. Las intervenciones sin cambios funcionales se validan proporcionalmente a su alcance. No sustituir el gate integral por pruebas focalizadas. Si no existe toolchain, código, CI o entorno suficiente, declarar `NO EJECUTADO` o `NO APLICA`, no `PASS`. No cerrar una intervención con inconsistencias relevantes ni presentar una comprobación parcial como validación integral. El cierre definitivo requiere satisfacer criterios de aceptación y registrar pendientes reales.
 
 ## 10. Referencias de partida
 

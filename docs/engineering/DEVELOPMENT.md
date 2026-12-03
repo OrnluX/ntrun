@@ -19,9 +19,22 @@ La rama estable es `main`, con ramas temporales por intervención cuando se just
 
 Conventional Commits en inglés (por ejemplo, `docs: describe execution model`, `feat(shell): add command history`, `fix(shell): preserve exit status`). El tipo local `lab` puede identificar experimentos. Mantener commits coherentes y pequeños sin dividir artificialmente una intervención.
 
-Secuencia: verificar instrucciones y HEAD, definir alcance, obtener autorización cuando corresponda, implementar, revisar diff, validar, actualizar documentación y publicar según AGENTS.md. Evitar reescrituras de historia y cambios ajenos; si la rama diverge, detener publicación y resolver explícitamente.
+Secuencia: verificar instrucciones y HEAD, definir alcance, obtener autorización cuando corresponda, implementar y probar, actualizar documentación, revisar el diff, ejecutar las validaciones finales y publicar según AGENTS.md. Evitar reescrituras de historia y cambios ajenos; si la rama diverge, detener publicación y resolver explícitamente.
 
 La migración de `master` a `main` se realizó mediante el renombrado de la rama existente en GitHub, verificado el 2026-12-03 sin cambio del commit de referencia. Para clones antiguos, actualizar el nombre local y su upstream. Véase [GitHub: renombrar una rama](https://docs.github.com/es/repositories/configuring-branches-and-merges-in-your-repository/managing-branches-in-your-repository/renaming-a-branch).
+
+## Ciclo obligatorio y criterio de finalización de funcionalidades
+
+Aprobado por el mantenedor el 2026-12-03. Aplicable a cada funcionalidad nueva o modificada del producto y del sitio web, respetando los modos de colaboración y el carácter educativo del proyecto.
+
+1. Definir comportamiento esperado, entradas, salidas, errores y criterios de aceptación proporcionales al alcance.
+2. Implementar el cambio autorizado; en modo LEARNING, preservar el trabajo del mantenedor y no resolver sus ejercicios sin solicitud.
+3. Incorporar o actualizar las pruebas unitarias de la funcionalidad, las de integración pertinentes y las regresiones necesarias, conforme a [TESTING.md](TESTING.md).
+4. Crear o actualizar la documentación canónica correspondiente al cambio: contratos observables en `docs/specifications/`, arquitectura en `docs/architecture/`, decisiones significativas en ADR, guías de uso en `docs/user/`, diseño en `docs/design/`, ingeniería en `docs/engineering/` y observaciones educativas en el laboratorio o investigación. Crear documentos solo cuando haya contenido real; no duplicar especificaciones ni abrir un ADR por cada funcionalidad. Mantener trazabilidad entre comportamiento documentado, implementación y pruebas.
+5. Revisar el diff y ejecutar el gate integral vigente definido en [TESTING.md](TESTING.md), además de validaciones específicas obligatorias del alcance. Registrar resultados y limitaciones reales.
+6. Con las comprobaciones obligatorias satisfechas, realizar commit y publicación ordinaria conforme a AGENTS.md. No cerrar una funcionalidad si faltan pruebas, documentación o validaciones aplicables; resolver fallos o elevar bloqueos al mantenedor antes de continuar.
+
+El código, las pruebas y los cambios documentales forman una misma unidad de entrega. Los cambios puramente documentales o de configuración se validan según su alcance, sin exigir pruebas unitarias ficticias de funcionalidades inexistentes. Los experimentos del laboratorio conservan su metodología y aislamiento.
 
 ## Referencias
 
