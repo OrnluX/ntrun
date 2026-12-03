@@ -33,6 +33,22 @@ La navegación de escritorio adopta un marco inclinado independiente, chasis ext
 
 Marco angular continuo con iluminación perimetral estática construida en CSS, sin recursos rasterizados adicionales; salida inicial visible, barra de desplazamiento fina, directorios en cian, usuario y ruta diferenciados, y cursor de bloque al estar vacío el campo de comando. El cursor parpadea solo al enfocar la entrada y respeta la reducción de movimiento. La terminal conserva los comandos simulados, historial, selector de temas y la identificación de vista conceptual. El tratamiento visual se limita al hero; las terminales de los diálogos mantienen su apariencia. Aproximación al diseño de referencia pendiente de aceptación visual.
 
+## Ambientación inferior y tarjetas de experiencias
+
+El fondo industrial inferior sustituye visualmente la escena vectorial desde el final del hero hasta el footer. Se integra mediante CSS con transición oscura superior, encuadre inferior y ajuste mobile. Las cuatro tarjetas conservan textos, enlaces y diálogos; sus ilustraciones sintéticas se sustituyen por WebP decorativos locales, con carga diferida, recorte angular y títulos de menor tamaño y peso. El gráfico ilustrativo mantiene la identificación «GRÁFICO DECORATIVO»; no representa benchmarks. El diagrama de arquitectura, panel de rendimiento y geometría del footer se conservan para la siguiente intervención. La escena SVG previa se mantiene detrás del header.
+
+Recursos generados con ChatGPT a partir de la referencia conceptual y optimizados para esta maqueta el 2026-12-03 (WebP con pérdida, calidad 75, método 6, sin EXIF/XMP). Se reutilizan los archivos aprobados sin recodificación:
+
+| Asset | Dimensiones | Bytes | Identificador de generación |
+|---|---:|---:|---|
+| [ntrun-lower-industrial.webp](../../website/prototypes/home/assets/ntrun-lower-industrial.webp) | 1916 × 821 | 104908 | `2a6e7d0c-f731-4e83-8f4e-9ecd0da6bf29` |
+| [ntrun-playground.webp](../../website/prototypes/home/assets/ntrun-playground.webp) | 800 × 450 | 38830 | `ce0b4ac4-e5a8-4649-8f1b-7a6531c0ba2d` |
+| [ntrun-themes.webp](../../website/prototypes/home/assets/ntrun-themes.webp) | 800 × 450 | 44590 | `c5a204f6-16b8-4f6e-b438-7095ae31f836` |
+| [ntrun-performance.webp](../../website/prototypes/home/assets/ntrun-performance.webp) | 800 × 450 | 31566 | `bc68eed9-888c-4699-89ac-23af3100cce2` |
+| [ntrun-devlog.webp](../../website/prototypes/home/assets/ntrun-devlog.webp) | 800 × 450 | 64330 | `2cc62760-e33e-4ba6-b2fe-befcd3493805` |
+
+Total: 284224 bytes. Verificar condiciones de uso del emblema inspirado en Rust antes del sitio de producción. Validación focalizada: Chromium a 320, 375, 390, 768, 1024, 1280, 1440, 1600 y 1920 px, con movimiento reducido y recursos WebP embebidos temporalmente en una copia local previa del prototipo con fuentes de respaldo (navegación local bloqueada). PASS de carga de imágenes, extensión del fondo hasta el footer, apertura/cierre de los cuatro diálogos y ausencia de desbordamiento horizontal y errores JS en dicha copia. Integridad de los cinco blobs remotos verificada; la aceptación visual del HTML vigente con fuentes reales y la carga por ruta relativa quedan pendientes. No se añade framework ni se ejecuta gate de producción.
+
 ## Pendientes
 
 Paleta y tipografía definitivas, logotipo, tokens, breakpoints, tamaños, motion, estados de componentes, assets de producción y especificaciones por página. La estética de la shell deberá adaptarse a ANSI/VT y al emulador anfitrión sin imponer efectos web ni contaminar salidas redirigidas.
