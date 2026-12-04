@@ -17,3 +17,7 @@ El sitio no es una dependencia de compilación ni ejecución del núcleo.
 ## Terminal Playground
 
 Abrir [el prototipo navegable](prototypes/playground/index.html) directamente en el navegador o desde la home. `prototypes/shared/` contiene la única fuente de markup del header/footer y diálogos, estilos y comportamiento compartidos. No mover los archivos de forma aislada: conservan rutas relativas a los assets de home. La simulación usa un sistema de archivos virtual en memoria, sin acceso al host. Pruebas de unidad opcionales con Node instalado: `node website/prototypes/playground/tests/workspace.test.cjs` desde la raíz. No es requisito de apertura ni dependencia de producción. Véase el [registro de diseño](../docs/design/website/pages/playground/MOCKUPS.md).
+
+## Architecture Explorer
+
+Abrir [el prototipo navegable](prototypes/architecture/index.html) directamente o desde la navegación común. Tres modos educativos con inspector contextual y controles de visualización. No ejecuta NTRUN ni el sistema anfitrión. Pruebas de estado: `node website/prototypes/architecture/tests/model.test.cjs`. Véase el [registro de diseño](../docs/design/website/pages/architecture/MOCKUPS.md).
