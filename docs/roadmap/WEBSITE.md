@@ -26,6 +26,8 @@ La numeración W es una propuesta de organización, no etapas ya aprobadas como 
 
 La iteración creativa de la home queda cerrada en alcance de prototipo, con aceptación del mantenedor. Consultar el [cierre de dirección artística](../design/ART_DIRECTION.md#cierre-de-la-iteración-de-home--2026-12-03). W01 y W02 continúan abiertos para sistematización de tokens/componentes, especificaciones y validación responsive y de accesibilidad. Se puede avanzar en el diseño de páginas internas a partir de esta base, empezando por la que el mantenedor elija; no implica adelantar su implementación de producción ni seleccionar stack. Mantener el desarrollo de la shell independiente.
 
+Al 2026-12-05, la exploración DESIGN incorpora cuatro prototipos navegables: Home (composición aceptada), [Terminal Playground](../design/website/pages/playground/MOCKUPS.md), [Architecture Explorer](../design/website/pages/architecture/MOCKUPS.md) y [Performance Lab](../design/website/pages/performance/MOCKUPS.md). Las páginas internas mantienen pendiente la aceptación visual de sus iteraciones. Performance Lab no contiene mediciones: espera la línea base de la shell y no adelanta contratos de importación ni implementación de producción.
+
 ## Referencias aportadas
 
 Consultar el [registro canónico de referencias visuales](../design/REFERENCES.md). No son dependencias ni autorizaciones de reutilización.

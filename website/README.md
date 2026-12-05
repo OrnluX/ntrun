@@ -21,3 +21,7 @@ Abrir [el prototipo navegable](prototypes/playground/index.html) directamente en
 ## Architecture Explorer
 
 Abrir [el prototipo navegable](prototypes/architecture/index.html) directamente o desde la navegación común. Tres modos educativos con inspector contextual y controles de visualización. No ejecuta NTRUN ni el sistema anfitrión. Pruebas de estado: `node website/prototypes/architecture/tests/model.test.cjs`. Véase el [registro de diseño](../docs/design/website/pages/architecture/MOCKUPS.md).
+
+## Performance Lab
+
+Abrir [el prototipo navegable](prototypes/performance/index.html) directamente o desde Rendimiento en el header y Laboratorio de rendimiento en la home. El enlace Ver método abre la vista metodológica. Cuatro vistas, configuración de métricas, escenarios y shells, inspector bajo demanda, ficha de referencia y protocolo reproducible. Todos los resultados están ausentes; las metas exploratorias se distinguen de los datos medidos. El modelo no define aún un contrato de importación ni ejecuta herramientas del sistema. Comparte temas, navegación, header, footer y diálogo de temas; conserva apertura mediante `file://`. La lluvia Matrix se desactiva en esta estación. Pruebas de estado: `node website/prototypes/performance/tests/model.test.cjs`. Véase el [registro de diseño](../docs/design/website/pages/performance/MOCKUPS.md) para alcance, evidencia y pendientes.

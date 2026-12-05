@@ -7,6 +7,7 @@ Fundación visual F00.7. Fecha de registro: 2026-12-02.
 | [Dirección artística](ART_DIRECTION.md) | Lenguaje visual aprobado y criterios de diseño. |
 | [Identidad de marca](BRAND_IDENTITY.md) | Nombre, tratamiento gráfico conceptual e idioma; decisiones pendientes. |
 | [Referencias](REFERENCES.md) | Inventario canónico de recursos externos y restricciones de uso. |
+| [Registro de maquetas de Performance Lab](website/pages/performance/MOCKUPS.md) | Estación de instrumentación, referencia seleccionada y prototipo de trabajo. |
 | [Registro de maquetas de Arquitectura](website/pages/architecture/MOCKUPS.md) | Referencia seleccionada y prototipo de trabajo. |
 | [Registro de maquetas de Playground](website/pages/playground/MOCKUPS.md) | Composición aprobada y prototipo de trabajo. |
 | [Registro de maquetas de home](website/pages/home/MOCKUPS.md) | Selección, procedencia, integridad y estado de incorporación de la referencia. |
